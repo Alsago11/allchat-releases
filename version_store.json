@@ -1,11 +1,15 @@
 {
-  "version": "0.63",
-  "publicada": "2026-10-28",
+  "version": "0.64",
+  "publicada": "2026-11-30",
   "novedades": [
-    "Conecta tu Discord y te regalamos 50 traducciones, una vez por cuenta. Lo tienes en Ajustes > Premium > Tu Discord, con el botón «Conectar y conseguir 50»: te llegan al pulsar «Acepto las reglas» en el Discord de AllChat. Se gastan después de tus 25 de cada día y no caducan. Si eres Premium no hay regalo, porque ya traduces sin límite, pero conectando entras con tu rol y tus canales.",
-    "Cuando gastas tus 25 traducciones del día, la tarjeta ya no solo avisa: trae el botón «Conseguir 50 gratis», que te lleva al Discord para que sigas traduciendo ahora. Y cuando gastas la última de regalo, una tarjeta te lo dice. La corrección sigue siempre, sin límite.",
-    "En Ajustes > Premium, debajo de las traducciones que llevas hoy, ves cuántas de regalo te quedan.",
-    "AllChat tiene su propio Discord y ahora te invita a entrar: a quien empieza, justo después de verificar el correo, y a quien ya usa AllChat, con una tarjeta que sale una sola vez cuando llevas dos días escribiendo. «Ahora no» la cierra y no vuelve a insistir. Si ya tienes tu Discord conectado, no te sale.",
-    "En los juegos, moverte con el chat cerrado ya no saca tarjetas. Pasaba con la Predicción y al seguir jugando después de enviar un mensaje. Ahora, si AllChat ve que mantienes las teclas para moverte, entiende que estás jugando y se calla hasta el siguiente Enter; y en los juegos a pantalla completa solo te propone algo con el chat abierto."
+    "En la copia de la Microsoft Store, al pulsar la flecha de arriba para actualizar ya no te quedas a ciegas: se abre una ventana dentro de Ajustes con cada paso (Petición, Descarga e Instalación), el porcentaje que da la Store y el tiempo que lleva. Puedes dejarla con «Seguir en segundo plano» y volver a verla con la flecha. La estrenarás con la próxima versión, porque esta se instala todavía a la manera de antes.",
+    "Cuando haya una oferta, la verás en Ajustes > Premium con su precio, lo que pagas después y hasta qué día dura. Se quita sola al acabar.",
+    "Las palabras alargadas también se traducen: «holaa» antes no daba tarjeta y ahora sale «Helloo», con tus letras de más. Vale para la Frase traductora y para Ctrl+Alt+A, y no gasta otra traducción.",
+    "La traducción ya no le añade a tu mensaje un punto final que tú no escribiste: en un chat casi nadie acaba con punto. Las interrogaciones, las exclamaciones y los puntos suspensivos se quedan.",
+    "Los interruptores de Ajustes sueltan unas letras de varios idiomas al encenderlos y al apagarlos. Solo se mueve en ese momento, así que con AllChat quieto no gasta nada, y si tienes apagados los efectos de animación de Windows, no sale.",
+    "Si mantienes pulsada una letra para alargar una palabra («holaaaa»), AllChat ya no lo confunde con moverte en un juego: la tarjeta sale como siempre. Y la Predicción ya no parpadea mientras la mantienes.",
+    "Lo que escribes en la casilla de la clave de Premium ya no se borra solo. Pasaba mientras AllChat esperaba tu regalo del Discord.",
+    "Con AllChat en inglés, los enlaces a los términos y a la privacidad abren las páginas en inglés.",
+    "El registro de AllChat (el archivo que nos mandas si algo falla) ya no guarda ni un trozo de lo que pegas al aplicar una corrección: solo cuántas palabras y letras. Así, si nos lo mandas, tus frases no van dentro."
   ]
 }
