@@ -1,15 +1,17 @@
 {
-  "version": "0.64",
-  "publicada": "2026-11-30",
+  "version": "0.65",
+  "publicada": "2026-12-18",
   "novedades": [
-    "En la copia de la Microsoft Store, al pulsar la flecha de arriba para actualizar ya no te quedas a ciegas: se abre una ventana dentro de Ajustes con cada paso (Petición, Descarga e Instalación), el porcentaje que da la Store y el tiempo que lleva. Puedes dejarla con «Seguir en segundo plano» y volver a verla con la flecha. La estrenarás con la próxima versión, porque esta se instala todavía a la manera de antes.",
-    "Cuando haya una oferta, la verás en Ajustes > Premium con su precio, lo que pagas después y hasta qué día dura. Se quita sola al acabar.",
-    "Las palabras alargadas también se traducen: «holaa» antes no daba tarjeta y ahora sale «Helloo», con tus letras de más. Vale para la Frase traductora y para Ctrl+Alt+A, y no gasta otra traducción.",
-    "La traducción ya no le añade a tu mensaje un punto final que tú no escribiste: en un chat casi nadie acaba con punto. Las interrogaciones, las exclamaciones y los puntos suspensivos se quedan.",
-    "Los interruptores de Ajustes sueltan unas letras de varios idiomas al encenderlos y al apagarlos. Solo se mueve en ese momento, así que con AllChat quieto no gasta nada, y si tienes apagados los efectos de animación de Windows, no sale.",
-    "Si mantienes pulsada una letra para alargar una palabra («holaaaa»), AllChat ya no lo confunde con moverte en un juego: la tarjeta sale como siempre. Y la Predicción ya no parpadea mientras la mantienes.",
-    "Lo que escribes en la casilla de la clave de Premium ya no se borra solo. Pasaba mientras AllChat esperaba tu regalo del Discord.",
-    "Con AllChat en inglés, los enlaces a los términos y a la privacidad abren las páginas en inglés.",
-    "El registro de AllChat (el archivo que nos mandas si algo falla) ya no guarda ni un trozo de lo que pegas al aplicar una corrección: solo cuántas palabras y letras. Así, si nos lo mandas, tus frases no van dentro."
+    "AllChat ya habla francés: los menús, las tarjetas, los avisos y el tour. Se elige en Ajustes > Idiomas, en «Idioma de AllChat».",
+    "El corrector elige mejor la palabra. Antes se quedaba con la primera que se parecía: «tengo ambre» salía «Tengo abre». Ahora mira también las palabras de al lado, y sale «Tengo hambre». Respeta mejor los nombres y las marcas, y ya no cambia por estilo lo que está bien escrito. Todo sigue pasando en tu PC.",
+    "Eco y Drako estrenan dibujo, como de pegatina, en Ajustes y en las tarjetas. Y la pandilla cambia de nombre: lo que era Tu PixelCrew ahora es «Tu Crew». Brasa, Trufa y Copo siguen con su dibujo de siempre.",
+    "Ahora eliges si quieres que te avisemos por correo de ofertas y novedades. Está apagado hasta que digas que sí, y lo cambias cuando quieras en Ajustes > Premium, en «Tu cuenta».",
+    "Si hay una versión nueva, te enteras antes: AllChat lo mira cada 3 horas y también al abrir Ajustes. Antes solo lo miraba al arrancar, y si nunca apagas el PC no te enterabas. El aviso de Windows sale una sola vez por versión.",
+    "AllChat se abre antes y gasta menos memoria. Y si el corrector de tu PC se cae, AllChat lo vuelve a encender sola.",
+    "Si abrías AllChat teniéndola ya abierta, podía quedarse congelada. Ahora te enseña la ventana que ya tenías.",
+    "Si una tarjeta fallaba, podían dejar de salir todas hasta que reiniciabas AllChat. Ahora ese fallo no para a las demás.",
+    "La traducción ya no se come el punto de las abreviaturas: «at 5 p.m.» se quedaba en «at 5 p.m».",
+    "Si hacías clic en la casilla de la clave de Premium, ibas al correo a copiarla y volvías, Ctrl+V no pegaba nada. Ahora la pega.",
+    "Si pides el enlace para entrar y cierras la ventana, al volver a abrirla sigue esperando a ese mismo enlace. Antes tenías que pedir otro. Vale los 15 minutos que dura el enlace, mientras no salgas de AllChat."
   ]
 }
